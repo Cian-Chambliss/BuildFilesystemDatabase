@@ -1,0 +1,6 @@
+{
+  "searchPath": "\\dev\\xbasicaddins",
+  "extensions": [".a5scr", ".a5udf", ".a5class"],
+  "databasePath": "./files.db",
+  "mode": "update"
+}

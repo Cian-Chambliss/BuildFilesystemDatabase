@@ -1,0 +1,13 @@
+{
+  "name": "filesystem-utility",
+  "version": "1.0.0",
+  "description": "Filesystem to SQLite indexing utility",
+  "main": "index.js",
+  "type": "commonjs",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "sqlite3": "^5.1.7"
+  }
+}
